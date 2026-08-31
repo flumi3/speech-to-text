@@ -1,3 +1,5 @@
+
+
 # Speech To Text
 
 This simple python project lets you convert the audio of a file into searchable text by using cloud computing resources from Azure Cognitive Services.
@@ -27,7 +29,7 @@ with this [Online Audio Converter](https://online-audio-converter.com/).
 
 ### Setup the environment
 
-1. Create virutal environment for installing the dependencies
+1. Create virtual environment for installing the dependencies
     ```shell
     python3 -m venv venv
     ```
